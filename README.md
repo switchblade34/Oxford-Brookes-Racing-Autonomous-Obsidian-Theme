@@ -1,10 +1,10 @@
-# OBRA — Obsidian Theme
+# obra — Obsidian Theme
 
 Dark and light themes for **Oxford Brookes Racing Autonomous (OBRA)**, the Formula Student UK driverless team. Colours come from the team's brand guidelines and match the [OBRA VS Code theme](https://github.com/switchblade34/Oxford-Brookes-Racing-Autonomous-VS-Code-Theme).
 
-![OBRA dark theme](images/dark.png)
+![obra dark theme](images/dark.png)
 
-![OBRA light theme](images/light.png)
+![obra light theme](images/light.png)
 
 ## Themes
 
@@ -29,12 +29,12 @@ Headings alternate between pink (levels 1, 3, 5) and turquoise (levels 2, 4, 6).
 
 ## Install
 
-**From the community themes list** (once approved): **Settings → Appearance → Themes → Manage**, search for *OBRA*, then **Install and use**.
+**From the community themes list** (once approved): **Settings → Appearance → Themes → Manage**, search for *obra*, then **Install and use**.
 
 **Manually:**
 1. Download `manifest.json` and `theme.css` from this repo.
-2. Put them in `<your vault>/.obsidian/themes/OBRA/`.
-3. In **Settings → Appearance → Themes**, refresh the list and choose **OBRA**.
+2. Put them in `<your vault>/.obsidian/themes/obra/`.
+3. In **Settings → Appearance → Themes**, refresh the list and choose **obra**.
 
 ## Tips
 

@@ -287,6 +287,16 @@ button.mod-cta {
   color: var(--text-normal);
 }
 
+/* tooltips (e.g. the file "last modified / created" popout): same fix */
+.tooltip {
+  background-color: var(--background-modifier-message);
+  color: var(--text-normal);
+  border: 1px solid var(--background-modifier-border);
+}
+.tooltip .tooltip-arrow {
+  border-bottom-color: var(--background-modifier-message);
+}
+
 /* ------------------------------------------------------------------ syntax (matches the VS Code theme) */
 .cm-s-obsidian span.cm-comment,
 .markdown-rendered .token.comment,

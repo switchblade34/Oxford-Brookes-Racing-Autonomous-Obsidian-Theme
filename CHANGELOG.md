@@ -1,6 +1,14 @@
 # Change Log
 
-All notable changes to the **OBRA** Obsidian theme are recorded here.
+All notable changes to the **obra** Obsidian theme are recorded here.
+
+## [1.0.2]
+
+- Fixed the file info popout (last modified and created) being white text on a white background in the light theme.
+
+## [1.0.1]
+
+- Fixed both community review warnings: the theme name is no longer all caps (now `obra`), and the licence name is set in `manifest.json`.
 
 ## [1.0.0]
 

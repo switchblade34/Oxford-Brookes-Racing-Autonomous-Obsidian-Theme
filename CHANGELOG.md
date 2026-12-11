@@ -1,6 +1,10 @@
 # Change Log
 
-All notable changes to the **obra** Obsidian theme are recorded here.
+All notable changes to the **OBRA** Obsidian theme are recorded here.
+
+## [1.0.3]
+
+- Restored the theme name to `OBRA` in `manifest.json`. Theme names cannot be changed once listed, so the `obra` rename in 1.0.1 and 1.0.2 had hidden the theme from the directory.
 
 ## [1.0.2]
 

@@ -2,6 +2,15 @@
 
 All notable changes to the **OBRA** Obsidian theme are recorded here.
 
+## [1.1.0]
+
+New feature: tasks can now be shown as "won't do".
+
+- Write `- [-] task` to mark a task as cancelled.
+- The checkbox is filled with Carbon Grey and shows an X, and the task text is struck through and greyed.
+- Works in Live Preview and Reading view, in both light and dark mode.
+- Open and done tasks are unchanged, including subtasks nested under a won't-do task.
+
 ## [1.0.5]
 
 - Removed the `license` field from `manifest.json`, which the community review flagged as unknown. The licence is unchanged and stays in `LICENSE`.

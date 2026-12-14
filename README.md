@@ -22,10 +22,22 @@ Switch between them in **Settings → Appearance → Base color scheme**.
 | Racing Pink | `#CD214D` | Accent (dark mode), odd headings, light-mode pane lines |
 | Neo Turquoise | `#00ADAF` | Accent (light mode), even headings, links, tags, dark-mode pane lines |
 | Ash | `#C0C0C0` | Text selection and highlights (dark mode) |
-| Carbon Grey | `#5B6066` | Comments and muted text (light mode) |
+| Carbon Grey | `#5B6066` | Comments and muted text (light mode), won't-do checkbox |
 | Glacier White | `#FFFFFF` | Editor background (light mode) |
 
 Headings alternate between pink (levels 1, 3, 5) and turquoise (levels 2, 4, 6). Code blocks use the same syntax colours as the VS Code theme.
+
+## Won't-do tasks
+
+Put a `-` in the box to mark a task as cancelled:
+
+```markdown
+- [ ] open
+- [x] done
+- [-] won't do
+```
+
+A won't-do task has a grey box with an X, and its text is struck through and greyed. It works in Live Preview and Reading view. Clicking the box clears it, the same as for a done task.
 
 ## Install
 

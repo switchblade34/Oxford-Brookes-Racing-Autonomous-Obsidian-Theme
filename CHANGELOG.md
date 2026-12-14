@@ -2,6 +2,10 @@
 
 All notable changes to the **OBRA** Obsidian theme are recorded here.
 
+## [1.1.1]
+
+- The X on won't-do checkboxes is now drawn with CSS gradients instead of a mask, which the community review flagged as only suported on Obsidian 1.4.5+. It looks almost the same.
+
 ## [1.1.0]
 
 New feature: tasks can now be shown as "won't do".

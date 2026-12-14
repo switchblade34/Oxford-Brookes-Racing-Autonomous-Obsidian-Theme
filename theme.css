@@ -80,8 +80,6 @@ body {
   --h4-color: #00CCD0;
   --h5-color: #EE5C85;
   --h6-color: #00CCD0;
-  --bold-color: #E0BF9A;
-  --italic-color: #E0BF9A;
 
   --blockquote-border-color: var(--interactive-accent);
   --blockquote-background-color: #000000;
@@ -170,8 +168,6 @@ body {
   --h4-color: #007B7D;
   --h5-color: #CD214D;
   --h6-color: #007B7D;
-  --bold-color: #845E3B;
-  --italic-color: #845E3B;
 
   --blockquote-border-color: var(--interactive-accent);
   --blockquote-background-color: #F7F7F7;
@@ -216,6 +212,9 @@ body {
   border-top: 1px solid var(--obra-turq);
   background: var(--background-secondary);
   color: var(--text-muted);
+}
+.theme-dark .status-bar {
+  border-top-color: var(--obra-pink);       /* side stays turquoise */
 }
 .workspace-tab-header.is-active .workspace-tab-header-inner-title {
   color: var(--text-normal);

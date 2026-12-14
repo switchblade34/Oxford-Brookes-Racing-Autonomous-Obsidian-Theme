@@ -1,10 +1,10 @@
-# obra — Obsidian Theme
+# OBRA — Obsidian Theme
 
 Dark and light themes for **Oxford Brookes Racing Autonomous (OBRA)**, the Formula Student UK driverless team. Colours come from the team's brand guidelines and match the [OBRA VS Code theme](https://github.com/switchblade34/Oxford-Brookes-Racing-Autonomous-VS-Code-Theme).
 
-![obra dark theme](images/dark.png)
+![OBRA dark theme](images/dark.png)
 
-![obra light theme](images/light.png)
+![OBRA light theme](images/light.png)
 
 ## Themes
 
@@ -23,18 +23,18 @@ Switch between them in **Settings → Appearance → Base color scheme**.
 | Neo Turquoise | `#00ADAF` | Accent (light mode), even headings, links, tags, dark-mode pane lines |
 | Ash | `#C0C0C0` | Text selection and highlights (dark mode) |
 | Carbon Grey | `#5B6066` | Comments and muted text (light mode) |
-| Glacier White | `#FFFFFF` | Editor background (light mode), bold text (dark mode) |
+| Glacier White | `#FFFFFF` | Editor background (light mode) |
 
 Headings alternate between pink (levels 1, 3, 5) and turquoise (levels 2, 4, 6). Code blocks use the same syntax colours as the VS Code theme.
 
 ## Install
 
-**From the community themes list** (once approved): **Settings → Appearance → Themes → Manage**, search for *obra*, then **Install and use**.
+**From the community themes list** (once approved): **Settings → Appearance → Themes → Manage**, search for *OBRA*, then **Install and use**.
 
 **Manually:**
 1. Download `manifest.json` and `theme.css` from this repo.
-2. Put them in `<your vault>/.obsidian/themes/obra/`.
-3. In **Settings → Appearance → Themes**, refresh the list and choose **obra**.
+2. Put them in `<your vault>/.obsidian/themes/OBRA/`.
+3. In **Settings → Appearance → Themes**, refresh the list and choose **OBRA**.
 
 ## Tips
 
